@@ -190,85 +190,124 @@
       gap: 1rem;
     }
 
+    .impresso-section {
+      padding: 3.5rem 4% 4.5rem;
+      max-width: 1240px;
+      margin: 0 auto;
+      background-color: var(--bg-alt);
+      border-radius: 18px;
+    }
+
+    .impresso-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+      justify-items: center;
+    }
+
     .materia-card {
+      width: 100%;
       display: flex;
       flex-direction: column;
       background-color: var(--bordo-card);
-      border-radius: 6px;
+      border-radius: 10px;
       overflow: hidden;
       text-decoration: none;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 6px 16px rgba(88, 0, 0, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
     .materia-card:hover {
-      transform: translateY(-5px);
+      transform: translateY(-6px);
       background-color: var(--bordo-hover);
-      box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
+      box-shadow: 0 14px 26px rgba(88, 0, 0, 0.25);
     }
 
     .materia-thumb {
       position: relative;
       width: 100%;
-      height: 185px;
+      height: 190px;
       overflow: hidden;
       background-color: #2b0000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .impresso-section .materia-thumb {
+      height: 215px;
+      padding: 8px;
+      background-color: #360000;
     }
 
     .materia-thumb img.foto-noticia {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center center;
       display: block;
+    }
+
+    .impresso-section .materia-thumb img.foto-noticia {
+      border-radius: 6px;
     }
 
     .selo-folha {
       position: absolute;
-      top: 8px;
-      right: 8px;
-      width: 42px;
-      height: 32px;
+      top: 10px;
+      right: 10px;
+      width: 40px;
+      height: 30px;
       object-fit: cover;
       border-radius: 6px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
       z-index: 2;
     }
 
     .materia-title {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      padding: 0.9rem 1rem;
+      padding: 1rem 1.05rem;
       color: var(--texto-branco);
       font-size: 0.88rem;
-      font-weight: 500;
-      line-height: 1.4;
+      font-weight: 600;
+      line-height: 1.45;
       letter-spacing: -0.01em;
       flex-grow: 1;
       display: flex;
       align-items: center;
+      justify-content: center;
+      text-align: center;
     }
 
     .mais-materias-card {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      width: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
       min-height: 240px;
       background-color: var(--bordo-card);
       color: var(--texto-branco);
-      border-radius: 6px;
+      border-radius: 10px;
       text-decoration: none;
       font-size: 1.15rem;
       font-weight: 600;
       padding: 1.5rem;
       text-align: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 6px 16px rgba(88, 0, 0, 0.12);
       transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
+    .impresso-section .mais-materias-card {
+      min-height: 100%;
+      background-color: var(--primary-btn);
+    }
+
     .mais-materias-card:hover {
-      transform: translateY(-5px);
-      background-color: var(--bordo-hover);
-      box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
+      transform: translateY(-6px);
+      background-color: var(--primary-hover);
+      box-shadow: 0 14px 26px rgba(88, 0, 0, 0.25);
     }
 
     footer {
@@ -277,12 +316,15 @@
       text-align: center;
       padding: 1.5rem;
       font-size: 0.95rem;
-      margin-top: 2rem;
+      margin-top: 3rem;
     }
 
     @media (max-width: 1100px) {
       .webjornalismo-grid {
         grid-template-columns: repeat(3, 1fr);
+      }
+      .impresso-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
@@ -305,7 +347,8 @@
     }
 
     @media (max-width: 650px) {
-      .webjornalismo-grid {
+      .webjornalismo-grid,
+      .impresso-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
@@ -466,12 +509,12 @@
     </div>
   </section>
 
-  <section id="jornal-impresso" class="webjornalismo-section">
+  <section id="jornal-impresso" class="impresso-section">
     <div class="webjornalismo-header">
       <h2>❦ Jornal impresso ❦</h2>
     </div>
 
-    <div class="webjornalismo-grid">
+    <div class="impresso-grid">
       <a href="https://folhadecandelaria.com.br/noticias/geral/marianita-ortaca-sera-patrona-da-feira-do-livro/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
           <img src="FOTO 1.jpeg" alt="MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO" class="foto-noticia">
