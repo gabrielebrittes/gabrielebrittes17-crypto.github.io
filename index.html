@@ -193,7 +193,7 @@
     .impresso-section {
       padding: 3.5rem 4% 4.5rem;
       max-width: 1280px;
-      margin: 0 auto;
+      margin: 0 auto 3rem;
       background-color: var(--bg-alt);
       border-radius: 18px;
     }
@@ -254,7 +254,6 @@
       object-position: center 12%;
     }
 
-    /* Ajustes finos de enquadramento para cada página impressa */
     .impresso-section .pos-1 { object-position: center 8%; }
     .impresso-section .pos-2 { object-position: center 15%; }
     .impresso-section .pos-3 { object-position: center 12%; }
@@ -264,14 +263,23 @@
 
     .selo-folha {
       position: absolute;
-      top: 12px;
-      right: 12px;
-      width: 38px;
-      height: 28px;
+      top: 10px;
+      right: 10px;
+      width: 44px;
+      height: 32px;
+      padding: 2px;
+      background-color: #ffffff;
+      border: 1px solid rgba(88, 0, 0, 0.18);
       object-fit: cover;
-      border-radius: 6px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(255, 255, 255, 0.65);
       z-index: 2;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .materia-card:hover .selo-folha {
+      transform: scale(1.06);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.9);
     }
 
     .materia-title {
@@ -371,7 +379,7 @@
       <a href="#inicio">Início</a>
       <a href="#webjornalismo">Webjornalismo</a>
       <a href="#jornal-impresso">Jornal impresso</a>
-      <a href="#inicio">Sobre</a>
+      <a href="#destaques-de-capa">Destaques de Capa</a>
     </nav>
   </header>
 
@@ -570,6 +578,46 @@
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">PAIXÃO QUE UNE GERAÇÕES</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
+        Mais matérias...
+      </a>
+    </div>
+  </section>
+
+  <section id="destaques-de-capa" class="impresso-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Destaques de Capa ❦</h2>
+    </div>
+
+    <div class="impresso-grid">
+      <a href="https://folhadecandelaria.com.br/noticias/geral/saude-e-movimento-na-melhor-idade/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="CAPA 1.jpeg" alt="ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM" class="foto-noticia pos-1">
+        </div>
+        <div class="materia-title">ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/entenda-para-onde-vai-o-lixo-que-voce-descarta/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="CAPA 2.jpeg" alt="MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA" class="foto-noticia pos-2">
+        </div>
+        <div class="materia-title">MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA</div>
+      </a>
+
+      <div class="materia-card">
+        <div class="materia-thumb">
+          <img src="CAPA 3.jpeg" alt="EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS" class="foto-noticia pos-3">
+        </div>
+        <div class="materia-title">EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS</div>
+      </div>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/guia-lopes-entre-as-melhores-do-rio-grande-do-sul/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="CAPA 4.jpeg" alt="GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL" class="foto-noticia pos-4">
+        </div>
+        <div class="materia-title">GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
