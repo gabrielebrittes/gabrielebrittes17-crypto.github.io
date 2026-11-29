@@ -192,7 +192,7 @@
 
     .impresso-section {
       padding: 3.5rem 4% 4.5rem;
-      max-width: 1240px;
+      max-width: 1280px;
       margin: 0 auto;
       background-color: var(--bg-alt);
       border-radius: 18px;
@@ -236,7 +236,7 @@
     }
 
     .impresso-section .materia-thumb {
-      height: 215px;
+      height: 265px;
       padding: 8px;
       background-color: #360000;
     }
@@ -251,14 +251,23 @@
 
     .impresso-section .materia-thumb img.foto-noticia {
       border-radius: 6px;
+      object-position: center 12%;
     }
+
+    /* Ajustes finos de enquadramento para cada página impressa */
+    .impresso-section .pos-1 { object-position: center 8%; }
+    .impresso-section .pos-2 { object-position: center 15%; }
+    .impresso-section .pos-3 { object-position: center 12%; }
+    .impresso-section .pos-4 { object-position: center 15%; }
+    .impresso-section .pos-5 { object-position: center 10%; }
+    .impresso-section .pos-6 { object-position: center 12%; }
 
     .selo-folha {
       position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 40px;
-      height: 30px;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 28px;
       object-fit: cover;
       border-radius: 6px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
@@ -517,7 +526,7 @@
     <div class="impresso-grid">
       <a href="https://folhadecandelaria.com.br/noticias/geral/marianita-ortaca-sera-patrona-da-feira-do-livro/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 1.jpeg" alt="MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO" class="foto-noticia">
+          <img src="FOTO 1.jpeg" alt="MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO" class="foto-noticia pos-1">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO</div>
@@ -525,7 +534,7 @@
 
       <a href="https://folhadecandelaria.com.br/especial/de-mae-para-mae-a-saudadetem-nome-de-menina/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 2.jpeg" alt="DE MÃE PARA MÃE: A SAUDADE TEM O NOME DE MENINA" class="foto-noticia">
+          <img src="FOTO 2.jpeg" alt="DE MÃE PARA MÃE: A SAUDADE TEM O NOME DE MENINA" class="foto-noticia pos-2">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">DE MÃE PARA MÃE: A SAUDADE TEM O NOME DE MENINA</div>
@@ -533,7 +542,7 @@
 
       <a href="https://folhadecandelaria.com.br/sem-categoria/a-historia-de-luta-e-superacao-de-carmen/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 3.jpeg" alt="A HISTÓRIA DE LUTA E SUPERAÇÃO DE CARMEN" class="foto-noticia">
+          <img src="FOTO 3.jpeg" alt="A HISTÓRIA DE LUTA E SUPERAÇÃO DE CARMEN" class="foto-noticia pos-3">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">A HISTÓRIA DE LUTA E SUPERAÇÃO DE CARMEN</div>
@@ -541,7 +550,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/linhas-de-onibus-rurais-sao-reduzidas/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 4.jpeg" alt="LINHAS DE ÔNIBUS RURAIS SÃO REDUZIDAS" class="foto-noticia">
+          <img src="FOTO 4.jpeg" alt="LINHAS DE ÔNIBUS RURAIS SÃO REDUZIDAS" class="foto-noticia pos-4">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">LINHAS DE ÔNIBUS RURAIS SÃO REDUZIDAS</div>
@@ -549,7 +558,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/meteorologista-candelariense-relata-sobre-o-clima-no-estado/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 5.jpeg" alt="METEOROLOGISTA CANDELARIENSE RELATA SOBRE O CLIMA NO ESTADO" class="foto-noticia">
+          <img src="FOTO 5.jpeg" alt="METEOROLOGISTA CANDELARIENSE RELATA SOBRE O CLIMA NO ESTADO" class="foto-noticia pos-5">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">METEOROLOGISTA CANDELARIENSE RELATA SOBRE O CLIMA NO ESTADO</div>
@@ -557,7 +566,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/paixao-que-atravessa-geracoes/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="FOTO 6.jpeg" alt="PAIXÃO QUE UNE GERAÇÕES" class="foto-noticia">
+          <img src="FOTO 6.jpeg" alt="PAIXÃO QUE UNE GERAÇÕES" class="foto-noticia pos-6">
           <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">PAIXÃO QUE UNE GERAÇÕES</div>
