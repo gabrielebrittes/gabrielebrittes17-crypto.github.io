@@ -14,6 +14,9 @@
       --bg-alt: #f9f6f6;
       --text-main: #1a1a1a;
       --text-muted: #4a4a4a;
+      --bordo-card: #580000;
+      --bordo-hover: #7a0000;
+      --texto-branco: #ffffff;
     }
 
     * {
@@ -162,154 +165,93 @@
       transform: translateY(-2px);
     }
 
-    section.content-section {
-      padding: 4rem 5%;
-      max-width: 1100px;
+    .webjornalismo-section {
+      padding: 4rem 4%;
+      max-width: 1380px;
       margin: 0 auto;
     }
 
-    section.alt-bg {
-      background-color: var(--bg-alt);
-      max-width: 100%;
-    }
-
-    section.alt-bg > .container {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    h2.section-title {
-      font-size: 2rem;
-      color: var(--primary-dark);
-      margin-bottom: 2rem;
+    .webjornalismo-header {
       text-align: center;
-      position: relative;
+      margin-bottom: 2.5rem;
     }
 
-    h2.section-title::after {
-      content: "";
-      display: block;
-      width: 60px;
-      height: 3px;
-      background-color: var(--primary-btn);
-      margin: 0.6rem auto 0;
+    .webjornalismo-header h2 {
+      font-size: 2.5rem;
+      color: var(--bordo-card);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
     }
 
-    .exp-grid {
+    .webjornalismo-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1.25rem;
     }
 
-    .exp-card {
-      background: #ffffff;
-      border-left: 4px solid var(--primary-btn);
-      padding: 1.5rem;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    }
-
-    .exp-card h3 {
-      font-size: 1.2rem;
-      color: var(--primary-dark);
-      margin-bottom: 0.3rem;
-    }
-
-    .exp-card span {
-      display: block;
-      font-size: 0.9rem;
-      color: #777;
-      margin-bottom: 0.8rem;
-      font-style: italic;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.8rem;
-    }
-
-    .work-card {
-      border: 1px solid #e6dada;
-      border-radius: 10px;
-      overflow: hidden;
-      background: #fff;
-      transition: transform 0.2s, box-shadow 0.2s;
+    .materia-card {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 1.5rem;
-    }
-
-    .work-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 8px 20px rgba(88, 0, 0, 0.1);
-    }
-
-    .work-tag {
-      display: inline-block;
-      background-color: #f3e5e5;
-      color: var(--primary-dark);
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 0.25rem 0.7rem;
-      border-radius: 20px;
-      margin-bottom: 0.8rem;
-      width: fit-content;
-    }
-
-    .work-card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 0.6rem;
-    }
-
-    .work-card p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      margin-bottom: 1.2rem;
-    }
-
-    .work-link {
-      color: var(--primary-btn);
-      font-weight: 700;
+      background-color: var(--bordo-card);
+      border-radius: 6px;
+      overflow: hidden;
       text-decoration: none;
-      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
-    .work-link:hover {
-      text-decoration: underline;
+    .materia-card:hover {
+      transform: translateY(-5px);
+      background-color: var(--bordo-hover);
+      box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
     }
 
-    .about-box {
-      text-align: center;
-      max-width: 780px;
-      margin: 0 auto;
+    .materia-thumb {
+      width: 100%;
+      height: 210px;
+      overflow: hidden;
+      background-color: #2b0000;
     }
 
-    .about-box p {
-      margin-bottom: 1.2rem;
-      font-size: 1.08rem;
+    .materia-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    .social-links {
+    .materia-title {
+      padding: 0.85rem 0.9rem;
+      color: var(--texto-branco);
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.35;
+      flex-grow: 1;
       display: flex;
+      align-items: center;
+    }
+
+    .mais-materias-card {
+      display: flex;
+      align-items: center;
       justify-content: center;
-      gap: 1rem;
-      margin-top: 1.8rem;
-      flex-wrap: wrap;
-    }
-
-    .social-links a {
-      background-color: var(--primary-dark);
-      color: #fff;
-      padding: 0.6rem 1.4rem;
-      border-radius: 8px;
+      min-height: 260px;
+      background-color: var(--bordo-card);
+      color: var(--texto-branco);
+      border-radius: 6px;
       text-decoration: none;
-      font-size: 1rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
-    .social-links a:hover {
-      background-color: var(--primary-btn);
+    .mais-materias-card:hover {
+      transform: translateY(-5px);
+      background-color: var(--bordo-hover);
+      box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
     }
 
     footer {
@@ -346,9 +288,9 @@
     <a href="#" class="logo">Gabriele Brittes</a>
     <nav>
       <a href="#inicio">Início</a>
-      <a href="#experiencia">Experiência</a>
-      <a href="#galeria">Galeria</a>
-      <a href="#sobre">Sobre</a>
+      <a href="#webjornalismo">Experiência</a>
+      <a href="#webjornalismo">Galeria</a>
+      <a href="#inicio">Sobre</a>
     </nav>
   </header>
 
@@ -386,13 +328,6 @@
       </a>
     </div>
   </main>
-
- <style>
-  :root {
-    --bordo-card: #580000;
-    --bordo-hover: #7a0000;
-    --texto-branco: #ffffff;
-  }
 
   <section id="webjornalismo" class="webjornalismo-section">
     <div class="webjornalismo-header">
@@ -489,7 +424,7 @@
       </a>
     </div>
   </section>
-   
+
   <footer>
     <p>© 2026 Gabriele Brittes • Portfólio Profissional</p>
   </footer>
