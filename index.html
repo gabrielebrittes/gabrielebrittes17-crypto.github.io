@@ -208,17 +208,30 @@
     }
 
     .materia-thumb {
+      position: relative;
       width: 100%;
       height: 185px;
       overflow: hidden;
       background-color: #2b0000;
     }
 
-    .materia-thumb img {
+    .materia-thumb img.foto-noticia {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .selo-folha {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 42px;
+      height: 32px;
+      object-fit: cover;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      z-index: 2;
     }
 
     .materia-title {
@@ -353,84 +366,96 @@
     <div class="webjornalismo-grid">
       <a href="https://folhadecandelaria.com.br/noticias/geral/o-que-as-bets-tem-a-ver-com-o-aumento-de-casos-de-suicidio/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-01.jpg.jpeg" alt="O que as Bets têm a ver com o aumento de casos de suicídio?">
+          <img src="noticia-01.jpg.jpeg" alt="O que as Bets têm a ver com o aumento de casos de suicídio?" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">O que as Bets têm a ver com o aumento de casos de suicídio?</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/especial/quando-o-outubro-rosa-teve-nome-de-odelia/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-02.jpg.jpeg" alt="Quando o Outubro Rosa teve o nome de Odélia">
+          <img src="noticia-02.jpg.jpeg" alt="Quando o Outubro Rosa teve o nome de Odélia" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Quando o Outubro Rosa teve o nome de Odélia</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/o-panorama-industrial-da-rsc-287/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-03.jpg.jpeg" alt="O panorama industrial da RSC-287">
+          <img src="noticia-03.jpg.jpeg" alt="O panorama industrial da RSC-287" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">O panorama industrial da RSC-287</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/os-esquecidos-do-canil-municipal/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-04.jpg.jpeg" alt="Os esquecidos do canil municipal">
+          <img src="noticia-04.jpg.jpeg" alt="Os esquecidos do canil municipal" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Os esquecidos do canil municipal</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/corretora-de-cerro-branco-ajuda-a-investir-nos-eua/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-05.jpg.jpeg" alt="Corretora de Cerro Branco ajuda a investir nos EUA">
+          <img src="noticia-05.jpg.jpeg" alt="Corretora de Cerro Branco ajuda a investir nos EUA" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Corretora de Cerro Branco ajuda a investir nos EUA</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/setembro-alerta-sobre-saude-mental/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-06.jpg.jpeg" alt="Setembro alerta sobre saúde mental">
+          <img src="noticia-06.jpg.jpeg" alt="Setembro alerta sobre saúde mental" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Setembro alerta sobre saúde mental</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/o-rosto-negro-da-mulher-candelariense/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-07.jpg.jpeg" alt="O rosto negro da mulher candelariense">
+          <img src="noticia-07.jpg.jpeg" alt="O rosto negro da mulher candelariense" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">O rosto negro da mulher candelariense</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/o-raio-x-do-combate-ao-abandono/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-08.jpg.jpeg" alt="O raio-X do combate ao abandono">
+          <img src="noticia-08.jpg.jpeg" alt="O raio-X do combate ao abandono" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">O raio-X do combate ao abandono</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/qual-o-impacto-da-reducao-da-jornada/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-09.jpg.jpeg" alt="Qual o impacto da redução da jornada?">
+          <img src="noticia-09.jpg.jpeg" alt="Qual o impacto da redução da jornada?" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Qual o impacto da redução da jornada?</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/sem-categoria/junho-e-o-mes-de-combate-a-violencia-contra-os-idosos/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-10.jpg.jpeg" alt="Junho é o mês de combate à violência contra os idosos">
+          <img src="noticia-10.jpg.jpeg" alt="Junho é o mês de combate à violência contra os idosos" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">Junho é o mês de combate à violência contra os idosos</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/a-historia-da-lacadora-que-coleciona-mais-de-50-trofeus/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-11.jpg.jpeg" alt="A história da laçadora que coleciona mais de 50 troféus">
+          <img src="noticia-11.jpg.jpeg" alt="A história da laçadora que coleciona mais de 50 troféus" class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">A história da laçadora que coleciona mais de 50 troféus</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/destruicao-para-todo-lado-relata-bombeiro-em-missao-na-venezuela/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="noticia-12.jpg.jpeg" alt='"Destruição para todo o lado", relata bombeiro em missão na Venezuela'>
+          <img src="noticia-12.jpg.jpeg" alt='"Destruição para todo o lado", relata bombeiro em missão na Venezuela' class="foto-noticia">
+          <img src="folha.jpeg" alt="Folha de Candelária" class="selo-folha">
         </div>
         <div class="materia-title">"Destruição para todo o lado", relata bombeiro em missão na Venezuela</div>
       </a>
