@@ -10,8 +10,8 @@
       --primary-dark: #580000;
       --primary-btn: #8f0000;
       --primary-hover: #b30000;
-      --bg-light: #ffffff;
-      --bg-alt: #f9f6f6;
+      --bg-light: #faf7f7;
+      --bg-alt: #f4eded;
       --text-main: #1a1a1a;
       --text-muted: #4a4a4a;
       --bordo-card: #580000;
@@ -44,6 +44,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 1.5rem;
+      border-bottom: 3px solid var(--primary-btn);
     }
 
     .logo {
@@ -56,33 +57,41 @@
 
     nav {
       display: flex;
-      gap: 1rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
     nav a {
-      background-color: var(--primary-btn);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
       text-decoration: none;
-      padding: 0.6rem 1.3rem;
-      border-radius: 10px;
-      font-size: 1.15rem;
-      transition: background-color 0.25s, transform 0.2s;
+      padding: 0.55rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      transition: background-color 0.25s, transform 0.2s, border-color 0.25s;
     }
 
     nav a:hover {
-      background-color: var(--primary-hover);
+      background-color: var(--primary-btn);
+      border-color: rgba(255, 255, 255, 0.45);
       transform: translateY(-2px);
     }
 
     .hero {
       max-width: 1200px;
-      margin: 0 auto;
-      padding: 4rem 5% 3rem;
+      margin: 2.5rem auto 1.5rem;
+      padding: 3rem 5%;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 3rem;
+      background-color: #ffffff;
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.1);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.05);
     }
 
     .hero-photo {
@@ -96,6 +105,7 @@
       object-fit: cover;
       object-position: center top;
       border-radius: 58% 42% 45% 55% / 45% 52% 48% 55%;
+      border: 3px solid rgba(88, 0, 0, 0.16);
       box-shadow: none;
     }
 
@@ -107,6 +117,7 @@
     .hero-content h1 {
       font-size: 2.3rem;
       font-weight: 600;
+      color: var(--primary-dark);
       margin-bottom: 2.2rem;
     }
 
@@ -121,22 +132,28 @@
     .pillar-item {
       flex: 1;
       max-width: 220px;
+      padding: 0.9rem 0.75rem;
+      border-radius: 10px;
+      background-color: var(--bg-alt);
+      border: 1px solid rgba(88, 0, 0, 0.08);
     }
 
     .pillar-icon {
-      font-size: 2.8rem;
-      margin-bottom: 0.6rem;
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
       display: block;
     }
 
     .pillar-item p {
-      font-size: 1.05rem;
-      font-weight: 500;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
     }
 
     .dot {
       font-size: 1.5rem;
-      color: var(--text-main);
+      color: var(--primary-btn);
       font-weight: bold;
     }
 
@@ -148,28 +165,35 @@
     }
 
     .btn-cv {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       display: inline-flex;
       align-items: center;
       gap: 0.6rem;
       background-color: var(--primary-btn);
       color: #ffffff;
       text-decoration: none;
-      font-size: 1.25rem;
+      font-size: 1.1rem;
       font-weight: 600;
       padding: 0.85rem 2rem;
-      border-radius: 12px;
-      transition: background-color 0.25s, transform 0.2s;
+      border-radius: 10px;
+      box-shadow: 0 6px 16px rgba(143, 0, 0, 0.2);
+      transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s;
     }
 
     .btn-cv:hover {
       background-color: var(--primary-hover);
       transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(143, 0, 0, 0.28);
     }
 
     .webjornalismo-section {
-      padding: 4rem 4%;
+      padding: 3.5rem 4%;
       max-width: 1380px;
-      margin: 0 auto;
+      margin: 2.5rem auto;
+      background-color: #ffffff;
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.09);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.04);
     }
 
     .webjornalismo-header {
@@ -178,16 +202,17 @@
     }
 
     .webjornalismo-header h2 {
-      font-size: 2.5rem;
+      font-size: 2.4rem;
       color: var(--bordo-card);
       font-weight: 700;
       margin-bottom: 0.4rem;
+      letter-spacing: -0.01em;
     }
 
     .webjornalismo-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 1rem;
+      gap: 1.1rem;
     }
 
     .impresso-section {
@@ -196,6 +221,8 @@
       margin: 0 auto 3rem;
       background-color: var(--bg-alt);
       border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.1);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.05);
     }
 
     .impresso-grid {
@@ -260,6 +287,74 @@
     .impresso-section .pos-4 { object-position: center 15%; }
     .impresso-section .pos-5 { object-position: center 10%; }
     .impresso-section .pos-6 { object-position: center 12%; }
+
+    .capas-section {
+      background-color: #efe5e5;
+      border: 1px solid rgba(88, 0, 0, 0.14);
+    }
+
+    .capas-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+
+    .capas-section .materia-card {
+      background-color: #420000;
+      border-top: 3px solid var(--primary-btn);
+    }
+
+    .capas-section .materia-card:hover {
+      background-color: #5c0000;
+    }
+
+    .capas-section .materia-thumb {
+      height: 285px;
+      padding: 12px;
+      background-color: #240000;
+    }
+
+    .capas-section .materia-thumb img.foto-noticia {
+      object-fit: contain;
+      object-position: center center;
+      border-radius: 4px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      transition: transform 0.25s ease;
+    }
+
+    .capas-section .materia-card:hover .materia-thumb img.foto-noticia {
+      transform: scale(1.02);
+    }
+
+    .tag-capa {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: var(--primary-dark);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.55rem;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      z-index: 2;
+    }
+
+    .capas-footer-action {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .capas-footer-action .mais-materias-card {
+      max-width: 280px;
+      min-height: 54px;
+      padding: 0.85rem 1.8rem;
+      font-size: 1rem;
+      background-color: var(--primary-btn);
+    }
 
     .selo-folha {
       position: absolute;
@@ -331,16 +426,19 @@
       background-color: var(--primary-dark);
       color: #ffffff;
       text-align: center;
-      padding: 1.5rem;
-      font-size: 0.95rem;
+      padding: 1.6rem;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.92rem;
       margin-top: 3rem;
+      border-top: 3px solid var(--primary-btn);
     }
 
     @media (max-width: 1100px) {
       .webjornalismo-grid {
         grid-template-columns: repeat(3, 1fr);
       }
-      .impresso-grid {
+      .impresso-grid,
+      .capas-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
@@ -353,10 +451,11 @@
       .hero {
         flex-direction: column;
         padding-top: 2.5rem;
+        margin: 1.5rem 3%;
       }
       .pillars {
         flex-direction: column;
-        gap: 1.2rem;
+        gap: 1rem;
       }
       .dot {
         display: none;
@@ -365,7 +464,8 @@
 
     @media (max-width: 650px) {
       .webjornalismo-grid,
-      .impresso-grid {
+      .impresso-grid,
+      .capas-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
@@ -586,40 +686,46 @@
     </div>
   </section>
 
-  <section id="destaques-de-capa" class="impresso-section">
+  <section id="destaques-de-capa" class="impresso-section capas-section">
     <div class="webjornalismo-header">
       <h2>❦ Destaques de Capa ❦</h2>
     </div>
 
-    <div class="impresso-grid">
+    <div class="capas-grid">
       <a href="https://folhadecandelaria.com.br/noticias/geral/saude-e-movimento-na-melhor-idade/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="CAPA 1.jpeg" alt="ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM" class="foto-noticia pos-1">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 1.jpeg" alt="ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM" class="foto-noticia">
         </div>
         <div class="materia-title">ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/entenda-para-onde-vai-o-lixo-que-voce-descarta/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="CAPA 2.jpeg" alt="MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA" class="foto-noticia pos-2">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 2.jpeg" alt="MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA" class="foto-noticia">
         </div>
         <div class="materia-title">MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA</div>
       </a>
 
       <div class="materia-card">
         <div class="materia-thumb">
-          <img src="CAPA 3.jpeg" alt="EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS" class="foto-noticia pos-3">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 3.jpeg" alt="EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS" class="foto-noticia">
         </div>
         <div class="materia-title">EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS</div>
       </div>
 
       <a href="https://folhadecandelaria.com.br/noticias/geral/guia-lopes-entre-as-melhores-do-rio-grande-do-sul/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
-          <img src="CAPA 4.jpeg" alt="GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL" class="foto-noticia pos-4">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 4.jpeg" alt="GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL" class="foto-noticia">
         </div>
         <div class="materia-title">GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL</div>
       </a>
+    </div>
 
+    <div class="capas-footer-action">
       <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
         Mais matérias...
       </a>
