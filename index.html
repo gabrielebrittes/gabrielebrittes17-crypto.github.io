@@ -387,78 +387,226 @@
     </div>
   </main>
 
-  <section id="experiencia" class="content-section alt-bg">
-    <div class="container">
-      <h2 class="section-title">Experiência</h2>
-      <div class="exp-grid">
-        <div class="exp-card">
-          <h3>Repórter e Jornalista Multimídia</h3>
-          <span>Folha de Candelária • Jornalismo Impresso e Digital</span>
-          <p>Apuração de pautas locais, cobertura política, serviços públicos, agronegócio e produção de reportagens especiais.</p>
-        </div>
-        <div class="exp-card">
-          <h3>Assessoria de Imprensa e Webjornalismo</h3>
-          <span>Comunicação Institucional e Redes Sociais</span>
-          <p>Redação de releases, relacionamento com a imprensa, planejamento de pautas e gestão de conteúdo para plataformas digitais.</p>
-        </div>
-        <div class="exp-card">
-          <h3>Telejornalismo e Projetos de Extensão</h3>
-          <span>Universidade Federal de Pelotas (UFPel)</span>
-          <p>Produção de reportagens em vídeo, roteirização, entrevistas e cobertura comunitária.</p>
-        </div>
+ <style>
+  :root {
+    --bordo-card: #580000;
+    --bordo-hover: #7a0000;
+    --texto-branco: #ffffff;
+  }
+
+  .webjornalismo-section {
+    padding: 4rem 4%;
+    max-width: 1380px;
+    margin: 0 auto;
+  }
+
+  .webjornalismo-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .webjornalismo-header h2 {
+    font-size: 2.5rem;
+    color: var(--bordo-card);
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+
+  .webjornalismo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .materia-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bordo-card);
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  }
+
+  .materia-card:hover {
+    transform: translateY(-5px);
+    background-color: var(--bordo-hover);
+    box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
+  }
+
+  .materia-thumb {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    background-color: #2b0000;
+  }
+
+  .materia-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .materia-title {
+    padding: 0.85rem 0.9rem;
+    color: var(--texto-branco);
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.35;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .mais-materias-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    background-color: var(--bordo-card);
+    color: var(--texto-branco);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  }
+
+  .mais-materias-card:hover {
+    transform: translateY(-5px);
+    background-color: var(--bordo-hover);
+    box-shadow: 0 10px 22px rgba(88, 0, 0, 0.22);
+  }
+</style>
+
+<section id="webjornalismo" class="webjornalismo-section">
+  <div class="webjornalismo-header">
+    <h2>❦ Webjornalismo ❦</h2>
+  </div>
+
+  <div class="webjornalismo-grid">
+    <a href="https://folhadecandelaria.com.br/noticias/geral/o-que-as-bets-tem-a-ver-com-o-aumento-de-casos-de-suicidio/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 1.jpeg" alt="O que as Bets têm a ver com o aumento de casos de suicídio?">
       </div>
-    </div>
-  </section>
+      <div class="materia-title">O que as Bets têm a ver com o aumento de casos de suicídio?</div>
+    </a>
 
-  <section id="galeria" class="content-section">
-    <h2 class="section-title">Galeria</h2>
-    <div class="gallery-grid">
-      <article class="work-card">
-        <div>
-          <span class="work-tag">Vídeo / Reels</span>
-          <h3>Funcionamento das Casas de Bombas em Pelotas</h3>
-          <p>Reportagem em vídeo explicando a operação do sistema de drenagem e prevenção contra cheias no município.</p>
-        </div>
-        <a href="#" target="_blank" class="work-link">Ver publicação →</a>
-      </article>
-
-      <article class="work-card">
-        <div>
-          <span class="work-tag">Reportagem Especial</span>
-          <h3>Gestão de Resíduos Sólidos e Reciclagem</h3>
-          <p>Matéria aprofundada sobre a logística da coleta seletiva, desafios ambientais e índices de reciclagem em Candelária.</p>
-        </div>
-        <a href="#" target="_blank" class="work-link">Ler matéria →</a>
-      </article>
-
-      <article class="work-card">
-        <div>
-          <span class="work-tag">Jornalismo Investigativo</span>
-          <h3>Serviços Públicos e Fiscalização Municipal</h3>
-          <p>Cobertura sobre demandas dos consumidores, infraestrutura urbana e acompanhamentos no Legislativo.</p>
-        </div>
-        <a href="#" target="_blank" class="work-link">Acessar portfólio completo →</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="sobre" class="content-section alt-bg">
-    <div class="container about-box">
-      <h2 class="section-title">Sobre</h2>
-      <p>
-        Sou jornalista graduada pela Universidade Federal de Pelotas (UFPel), com trajetória marcada pela versatilidade entre o jornalismo impresso, audiovisual, web e assessoria de comunicação.
-      </p>
-      <p>
-        Tenho interesse especial em contar histórias de impacto social, produzir conteúdos estratégicos para redes sociais e transformar informações complexas em narrativas acessíveis.
-      </p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
-        <a href="https://www.behance.net" target="_blank">Behance</a>
-        <a href="https://www.instagram.com" target="_blank">Instagram</a>
-        <a href="mailto:seuemail@exemplo.com">E-mail</a>
+    <a href="https://folhadecandelaria.com.br/especial/quando-o-outubro-rosa-teve-nome-de-odelia/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 2.jpeg" alt="Quando o Outubro Rosa teve o nome de Odélia">
       </div>
-    </div>
-  </section>
+      <div class="materia-title">Quando o Outubro Rosa teve o nome de Odélia</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/o-panorama-industrial-da-rsc-287/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 3.jpeg" alt="O panorama industrial da RSC-287">
+      </div>
+      <div class="materia-title">O panorama industrial da RSC-287</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/os-esquecidos-do-canil-municipal/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 4.jpeg" alt="Os esquecidos do canil municipal">
+      </div>
+      <div class="materia-title">Os esquecidos do canil municipal</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/corretora-de-cerro-branco-ajuda-a-investir-nos-eua/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 5.jpg" alt="Corretora de Cerro Branco ajuda a investir nos EUA">
+      </div>
+      <div class="materia-title">Corretora de Cerro Branco ajuda a investir nos EUA</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/setembro-alerta-sobre-saude-mental/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 6.jpeg" alt="Setembro alerta sobre saúde mental">
+      </div>
+      <div class="materia-title">Setembro alerta sobre saúde mental</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/o-rosto-negro-da-mulher-candelariense/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 7.jpeg" alt="O rosto negro da mulher candelariense">
+      </div>
+      <div class="materia-title">O rosto negro da mulher candelariense</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/o-raio-x-do-combate-ao-abandono/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 8.jpg" alt="O raio-X do combate ao abandono">
+      </div>
+      <div class="materia-title">O raio-X do combate ao abandono</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/qual-o-impacto-da-reducao-da-jornada/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 9.jpeg" alt="Qual o impacto da redução da jornada?">
+      </div>
+      <div class="materia-title">Qual o impacto da redução da jornada?</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/sem-categoria/junho-e-o-mes-de-combate-a-violencia-contra-os-idosos/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 10.jpeg" alt="Junho é o mês de combate à violência contra os idosos">
+      </div>
+      <div class="materia-title">Junho é o mês de combate à violência contra os idosos</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/consciencia-coletiva-e-a-principalestrategia-para-frear-a-violencia/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 11.jpeg" alt="Consciência coletiva é a principal estratégia para frear a violência">
+      </div>
+      <div class="materia-title">Consciência coletiva é a principal estratégia para frear a violência</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/grupo-articula-criacao-de-lei-de-cotas-raciais-para-concursos/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 12.jpeg" alt="Grupo articula criação de lei de cotas raciais para concursos">
+      </div>
+      <div class="materia-title">Grupo articula criação de lei de cotas raciais para concursos</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/politica/oitivas-da-cpi-do-cras-tem-quatro-faltas/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 13.jpeg" alt="Oitivas da CPI do CRAS tem quatro faltas">
+      </div>
+      <div class="materia-title">Oitivas da CPI do CRAS tem quatro faltas</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/sem-categoria/a-historia-de-luta-e-superacao-de-carmen/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 14.jpeg" alt="A história de luta e superação de Carmen">
+      </div>
+      <div class="materia-title">A história de luta e superação de Carmen</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/a-historia-da-lacadora-que-coleciona-mais-de-50-trofeus/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 15.jpg" alt="A história da laçadora que coleciona mais de 50 troféus">
+      </div>
+      <div class="materia-title">A história da laçadora que coleciona mais de 50 troféus</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/noticias/geral/destruicao-para-todo-lado-relata-bombeiro-em-missao-na-venezuela/" target="_blank" rel="noopener noreferrer" class="materia-card">
+      <div class="materia-thumb">
+        <img src="FOTO 16.jpeg" alt='"Destruição para todo o lado", relata bombeiro em missão na Venezuela'>
+      </div>
+      <div class="materia-title">"Destruição para todo o lado", relata bombeiro em missão na Venezuela</div>
+    </a>
+
+    <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
+      Mais matérias...
+    </a>
+  </div>
+</section>
 
   <footer>
     <p>© 2026 Gabriele Brittes • Portfólio Profissional</p>
