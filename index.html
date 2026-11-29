@@ -358,23 +358,24 @@
 
     .selo-folha {
       position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 44px;
-      height: 32px;
-      padding: 2px;
-      background-color: #ffffff;
-      border: 1px solid rgba(88, 0, 0, 0.18);
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(255, 255, 255, 0.65);
+      top: 8px;
+      right: 8px;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      background-color: transparent;
+      border: none;
+      object-fit: contain;
+      border-radius: 0;
+      box-shadow: none;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
       z-index: 2;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.25s ease, filter 0.25s ease;
     }
 
     .materia-card:hover .selo-folha {
-      transform: scale(1.06);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.9);
+      transform: scale(1.05);
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.45));
     }
 
     .materia-title {
@@ -767,9 +768,9 @@
       <a href="https://folhadecandelaria.com.br/noticias/geral/por-que-as-pessoas-estao-indo-para-a-academia/" target="_blank" rel="noopener noreferrer" class="materia-card">
         <div class="materia-thumb">
           <span class="tag-capa">CAPA</span>
-          <img src="CAPA SAÚDE.jpeg" alt="CAPA DO CADERNO DE SAÚDE: CORPO E MENTE EM MOVIMENTO" class="foto-noticia">
+          <img src="CAPA SAÚDE.jpeg" alt="FOLHA&SAÚDE: CORPO E MENTE EM MOVIMENTO" class="foto-noticia">
         </div>
-        <div class="materia-title">CAPA DO CADERNO DE SAÚDE: CORPO E MENTE EM MOVIMENTO</div>
+        <div class="materia-title">FOLHA&SAÚDE: CORPO E MENTE EM MOVIMENTO</div>
       </a>
 
       <a href="https://folhadecandelaria.com.br/especial/a-historia-de-uma-geracao-construida-dentro-do-ctg/" target="_blank" rel="noopener noreferrer" class="materia-card">
