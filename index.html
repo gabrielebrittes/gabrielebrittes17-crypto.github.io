@@ -254,7 +254,47 @@
     .policia-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
+      gap: 1.35rem;
+    }
+
+    .policia-section .video-card {
+      background-color: #360000;
+      border: 1px solid rgba(88, 0, 0, 0.22);
+    }
+
+    .policia-section .video-card:hover {
+      background-color: #580000;
+    }
+
+    .policia-section .video-thumb {
+      height: 240px;
+      background-color: #1f0000;
+    }
+
+    .policia-section .video-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(20, 0, 0, 0.18) 0%,
+        rgba(20, 0, 0, 0.04) 45%,
+        rgba(32, 0, 0, 0.62) 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .policia-pos-1 {
+      object-position: center center;
+    }
+
+    .policia-pos-2 {
+      object-position: center 42%;
+    }
+
+    .policia-pos-3 {
+      object-position: center 14%;
     }
 
     .opiniao-section .video-thumb {
@@ -1255,7 +1295,7 @@
     <div class="policia-grid">
       <a href="https://folhadecandelaria.com.br/noticias/policia/homem-e-preso-por-porte-ilegal-de-arma/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="policia-1.jpeg" alt="Homem é preso por porte ilegal de arma">
+          <img src="policia-1.jpeg" alt="Homem é preso por porte ilegal de arma" class="policia-pos-1">
         </div>
         <div class="video-info">
           <span class="video-tag">Segurança Pública</span>
@@ -1265,7 +1305,7 @@
 
       <a href="https://www.instagram.com/reel/Dd4qU1HyoKX/?evlk=bmd6Mjk1N25yZ25r" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="policia-2.jpeg" alt="Brigada Militar detalha investigação sobre morte de mãe e filha na Vila Passa Sete, em Candelária">
+          <img src="policia-2.jpeg" alt="Brigada Militar detalha investigação sobre morte de mãe e filha na Vila Passa Sete, em Candelária" class="policia-pos-2">
           <span class="play-centro" aria-hidden="true"></span>
         </div>
         <div class="video-info">
@@ -1276,7 +1316,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/policia/homem-e-preso-apos-descumprimento-de-medida-protetiva/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="policia-3.jpeg" alt="Homem é preso após descumprir medida protetiva">
+          <img src="policia-3.jpeg" alt="Homem é preso após descumprir medida protetiva" class="policia-pos-3">
         </div>
         <div class="video-info">
           <span class="video-tag">Segurança Pública</span>
