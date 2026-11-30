@@ -216,6 +216,16 @@
       box-shadow: 0 8px 24px rgba(88, 0, 0, 0.05);
     }
 
+    .policia-section {
+      padding: 3.5rem 4%;
+      max-width: 1380px;
+      margin: 2.5rem auto;
+      background: linear-gradient(180deg, #f6ecec 0%, #eadada 100%);
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.16);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
+    }
+
     .videos-subtitulo {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.92rem;
@@ -238,6 +248,12 @@
     .opiniao-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .policia-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.25rem;
     }
 
@@ -608,7 +624,8 @@
 
     @media (max-width: 1100px) {
       .webjornalismo-grid,
-      .producoes-grid {
+      .producoes-grid,
+      .policia-grid {
         grid-template-columns: repeat(3, 1fr);
       }
       .videos-grid,
@@ -641,6 +658,7 @@
     @media (max-width: 650px) {
       .webjornalismo-grid,
       .producoes-grid,
+      .policia-grid,
       .videos-grid,
       .opiniao-grid,
       .impresso-grid,
@@ -665,6 +683,7 @@
       <a href="#webjornalismo">Webjornalismo</a>
       <a href="#jornal-impresso">Jornal impresso</a>
       <a href="#destaques-de-capa">Destaques de Capa</a>
+      <a href="#policia">Polícia</a>
     </nav>
   </header>
 
@@ -1223,6 +1242,46 @@
     <div class="capas-footer-action">
       <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
         Mais matérias...
+      </a>
+    </div>
+  </section>
+
+  <section id="policia" class="policia-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Polícia ❦</h2>
+      <p class="videos-subtitulo">Clique para conferir a cobertura completa</p>
+    </div>
+
+    <div class="policia-grid">
+      <a href="https://folhadecandelaria.com.br/noticias/policia/homem-e-preso-por-porte-ilegal-de-arma/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="policia-1.jpeg" alt="Homem é preso por porte ilegal de arma">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Segurança Pública</span>
+          <div class="video-title">Homem é preso por porte ilegal de arma</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/Dd4qU1HyoKX/?evlk=bmd6Mjk1N25yZ25r" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="policia-2.jpeg" alt="Brigada Militar detalha investigação sobre morte de mãe e filha na Vila Passa Sete, em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Entrevista • Investigação</span>
+          <div class="video-title">Brigada Militar detalha investigação sobre morte de mãe e filha na Vila Passa Sete, em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/policia/homem-e-preso-apos-descumprimento-de-medida-protetiva/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="policia-3.jpeg" alt="Homem é preso após descumprir medida protetiva">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Segurança Pública</span>
+          <div class="video-title">Homem é preso após descumprir medida protetiva</div>
+        </div>
       </a>
     </div>
   </section>
