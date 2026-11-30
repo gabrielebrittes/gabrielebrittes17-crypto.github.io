@@ -186,6 +186,198 @@
       box-shadow: 0 10px 22px rgba(143, 0, 0, 0.28);
     }
 
+    /* Esteira de Vídeo Reportagens */
+    .videos-section {
+      padding: 3.5rem 4%;
+      max-width: 1380px;
+      margin: 2.5rem auto;
+      background: linear-gradient(180deg, #f8efef 0%, #f1e6e6 100%);
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.14);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
+    }
+
+    .videos-subtitulo {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .videos-track {
+      display: flex;
+      gap: 1.25rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 0.5rem 0.25rem 1.3rem;
+    }
+
+    .videos-track::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .videos-track::-webkit-scrollbar-track {
+      background: rgba(88, 0, 0, 0.08);
+      border-radius: 999px;
+    }
+
+    .videos-track::-webkit-scrollbar-thumb {
+      background: var(--primary-btn);
+      border-radius: 999px;
+    }
+
+    .video-card {
+      flex: 0 0 255px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      background-color: #3b0000;
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(88, 0, 0, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-6px);
+      background-color: #580000;
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow: 0 16px 28px rgba(88, 0, 0, 0.28);
+    }
+
+    .video-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 14;
+      overflow: hidden;
+      background-color: #1f0000;
+    }
+
+    .video-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(20, 0, 0, 0.12) 0%,
+        rgba(20, 0, 0, 0.22) 50%,
+        rgba(20, 0, 0, 0.72) 100%
+      );
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .video-card:hover .video-thumb::after {
+      opacity: 0.85;
+    }
+
+    .video-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .video-card:hover .video-thumb img {
+      transform: scale(1.04);
+    }
+
+    .video-formato {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      background-color: rgba(25, 0, 0, 0.78);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.55rem;
+      border-radius: 5px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(4px);
+    }
+
+    .play-centro {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: rgba(143, 0, 0, 0.92);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .play-centro::before {
+      content: "";
+      margin-left: 4px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 10px 0 10px 18px;
+      border-color: transparent transparent transparent #ffffff;
+    }
+
+    .video-card:hover .play-centro {
+      transform: translate(-50%, -50%) scale(1.1);
+      background-color: var(--primary-hover);
+    }
+
+    .video-acao-rodape {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      z-index: 2;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #ffffff;
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 0.22rem 0.55rem;
+      border-radius: 5px;
+    }
+
+    .video-info {
+      padding: 0.95rem 1rem 1.05rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex-grow: 1;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .video-tag {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #f3c6c6;
+    }
+
+    .video-title {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--texto-branco);
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
     .webjornalismo-section {
       padding: 3.5rem 4%;
       max-width: 1380px;
@@ -470,6 +662,9 @@
       .capas-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+      .video-card {
+        flex: 0 0 215px;
+      }
     }
   </style>
 </head>
@@ -479,6 +674,7 @@
     <a href="#" class="logo">Gabriele Brittes</a>
     <nav>
       <a href="#inicio">Início</a>
+      <a href="#video-reportagens">Vídeo Reportagens</a>
       <a href="#webjornalismo">Webjornalismo</a>
       <a href="#jornal-impresso">Jornal impresso</a>
       <a href="#destaques-de-capa">Destaques de Capa</a>
@@ -519,6 +715,171 @@
       </a>
     </div>
   </main>
+
+  <section id="video-reportagens" class="videos-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Vídeo Reportagens ❦</h2>
+      <p class="videos-subtitulo">Clique sobre o vídeo para assistir na publicação original</p>
+    </div>
+
+    <div class="videos-track">
+      <a href="https://www.instagram.com/reel/DdcM0ZdytRn/?gwpx=aXh3czFmYnE1MGF6" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 1.jpeg" alt="Caminhada antirracista mobiliza comunidade em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Reportagem em Vídeo</span>
+          <div class="video-title">Caminhada antirracista mobiliza comunidade em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DZanSrvyuon/?cnvx=bnc1djFxZ292ZGR4" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 2.jpeg" alt="25º Encontro Municipal celebra a troca de sementes crioulas">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cobertura Especial</span>
+          <div class="video-title">25º Encontro Municipal celebra a troca de sementes crioulas</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/CxJG48Bgj5l/?bqrl=YnE1Nm5uOGZsMW05" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 3.jpeg" alt="Como funcionam as casas de bombas na prevenção contra cheias">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Serviço e Utilidade Pública</span>
+          <div class="video-title">Como funcionam as casas de bombas na prevenção contra cheias</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DXRuw6LkWko/?gwpx=MTF0dWhueGw2M3h4eg==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 4.jpeg" alt='Entrevista: jornalista Isabel Ferrari debate "Inclusão Amorosa"'>
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Entrevista</span>
+          <div class="video-title">Entrevista: jornalista Isabel Ferrari debate "Inclusão Amorosa"</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DcCZWJDyekg/?knvt=MW5jd2I2M2Z1ZW90NQ==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 5.jpeg" alt="Os bastidores e a emoção da final da Taça Sicredi de Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Esporte</span>
+          <div class="video-title">Os bastidores e a emoção da final da Taça Sicredi de Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DeFoX5Tkh0t/?jplx=MWQ4bjB2NzMzcmJkdA==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 6.jpeg" alt="Cobertura ao vivo: a apuração das Eleições 2026">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Política • Ao Vivo</span>
+          <div class="video-title">Cobertura ao vivo: a apuração das Eleições 2026</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DaEFvz9SqyO/?gwpx=ZzF3dHhhdXhzbzdt" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 7.jpeg" alt="Feira no coreto da praça incentiva a adoção responsável de animais">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Comunidade</span>
+          <div class="video-title">Feira no coreto da praça incentiva a adoção responsável de animais</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/CxySAPngQPN/?hvrq=MWFrcDlyZ2s2N2MzZw==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 8.jpeg" alt="Entenda como os ventos influenciam o nível do Canal São Gonçalo">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Clima e Meio Ambiente</span>
+          <div class="video-title">Entenda como os ventos influenciam o nível do Canal São Gonçalo</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/C1dhzz4AcLh/?jplx=cmQydjQ0ZmN6Zmt6" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 9.jpeg" alt="Retrospectiva 2023: os principais projetos da Câmara de Pelotas">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Jornalismo Institucional</span>
+          <div class="video-title">Retrospectiva 2023: os principais projetos da Câmara de Pelotas</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reels/Dc9cR_oyonu/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 10.jpeg" alt="Desfile cívico celebra a Independência do Brasil em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cobertura Especial</span>
+          <div class="video-title">Desfile cívico celebra a Independência do Brasil em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DWT4UHUjg1W/?gwpx=MXc2aW83Yjc0cHlnOA==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 11.jpeg" alt="Destaques e movimentação da Expoagro 2026">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Agronegócio e Eventos</span>
+          <div class="video-title">Destaques e movimentação da Expoagro 2026</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DeO8Re1yj3R/?knvt=MWswb2NkZW50bjZ0aw==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <span class="video-formato">Reels</span>
+          <img src="VIDEO 12.jpeg" alt="19ª Feira do Livro abre programação cultural em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+          <span class="video-acao-rodape">Ver vídeo ↗</span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cultura</span>
+          <div class="video-title">19ª Feira do Livro abre programação cultural em Candelária</div>
+        </div>
+      </a>
+    </div>
+  </section>
 
   <section id="webjornalismo" class="webjornalismo-section">
     <div class="webjornalismo-header">
