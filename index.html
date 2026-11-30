@@ -226,6 +226,16 @@
       box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
     }
 
+    .comercial-section {
+      padding: 3.5rem 4%;
+      max-width: 1380px;
+      margin: 2.5rem auto;
+      background: linear-gradient(180deg, #faf3f3 0%, #f3e6e6 100%);
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.14);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.05);
+    }
+
     .videos-subtitulo {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.92rem;
@@ -255,6 +265,12 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1.35rem;
+    }
+
+    .comercial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
     }
 
     .policia-section .video-card {
@@ -665,7 +681,8 @@
     @media (max-width: 1100px) {
       .webjornalismo-grid,
       .producoes-grid,
-      .policia-grid {
+      .policia-grid,
+      .comercial-grid {
         grid-template-columns: repeat(3, 1fr);
       }
       .videos-grid,
@@ -699,6 +716,7 @@
       .webjornalismo-grid,
       .producoes-grid,
       .policia-grid,
+      .comercial-grid,
       .videos-grid,
       .opiniao-grid,
       .impresso-grid,
@@ -724,6 +742,7 @@
       <a href="#jornal-impresso">Jornal impresso</a>
       <a href="#destaques-de-capa">Destaques de Capa</a>
       <a href="#policia">Polícia</a>
+      <a href="#conteudo-comercial">Conteúdo Comercial</a>
     </nav>
   </header>
 
@@ -1321,6 +1340,68 @@
         <div class="video-info">
           <span class="video-tag">Segurança Pública</span>
           <div class="video-title">Homem é preso após descumprir medida protetiva</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="conteudo-comercial" class="comercial-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Conteúdo Comercial ❦</h2>
+      <p class="videos-subtitulo">Informe comercial, campanhas e conteúdos especiais</p>
+    </div>
+
+    <div class="comercial-grid">
+      <a href="https://folhadecandelaria.com.br/informe-comercial/emporium-coffee-wine-o-encontro-do-sabor-com-a-sofisticacao/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="comercial-1.jpeg" alt="Emporium Coffee & Wine reúne gastronomia e sofisticação em Candelária">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Informe Comercial</span>
+          <div class="video-title">Emporium Coffee & Wine reúne gastronomia e sofisticação em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DYZ3D9CxgCO/?hvrq=MTBjZnhmbHR0c3pn" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="comercial-2.jpeg" alt="Posto Rincão apresenta novidades para o atendimento ao cliente">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Conteúdo Comercial • Vídeo</span>
+          <div class="video-title">Posto Rincão apresenta novidades para o atendimento ao cliente</div>
+        </div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/informe-comercial/clinica-reviva-inaugurada-foca-em-cuidado-e-estetica/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="comercial-3.jpeg" alt="Clínica Reviva inaugura espaço voltado a cuidado e estética">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Informe Comercial</span>
+          <div class="video-title">Clínica Reviva inaugura espaço voltado a cuidado e estética</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DcR4sJUSLEV/?jplx=MTY5azk5cHVzejYyMw==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="comercial-4.jpeg" alt="Confira o resultado do sorteio da promoção Torcida Premiada">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Campanha • Vídeo</span>
+          <div class="video-title">Confira o resultado do sorteio da promoção Torcida Premiada</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DeSrk4yyan_/?gwpx=N3EydzlxNGdqaHk2" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="comercial-5.jpeg" alt="Trajes típicos para a Oktoberfest ganham destaque na programação">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Conteúdo Comercial • Vídeo</span>
+          <div class="video-title">Trajes típicos para a Oktoberfest ganham destaque na programação</div>
         </div>
       </a>
     </div>
