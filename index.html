@@ -241,6 +241,24 @@
       gap: 1.25rem;
     }
 
+    .opiniao-section .video-thumb {
+      height: 235px;
+      background-color: #240000;
+    }
+
+    .opiniao-section .video-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 45%, rgba(36, 0, 0, 0.55) 100%);
+      pointer-events: none;
+    }
+
+    .opiniao-pos-1 { object-position: center 20%; }
+    .opiniao-pos-2 { object-position: center 25%; }
+    .opiniao-pos-3 { object-position: center 20%; }
+    .opiniao-pos-4 { object-position: center 15%; }
+
     .video-card {
       width: 100%;
       display: flex;
@@ -899,7 +917,7 @@
     <div class="opiniao-grid">
       <a href="https://wp.ufpel.edu.br/superavit/2025/02/20/opiniao-por-que-o-brasil-continua-sendo-um-pais-desigual/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="opi-1.jpeg.jpeg" alt="Por que o Brasil continua sendo um país desigual?">
+          <img src="opi-1.jpeg.jpeg" alt="Por que o Brasil continua sendo um país desigual?" class="opiniao-pos-1">
         </div>
         <div class="video-info">
           <span class="video-tag">Desigualdade • Superávit</span>
@@ -909,7 +927,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/opiniao/o-uivo-no-fundo-da-baia/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="opi-2.jpeg.jpeg" alt="O uivo no fundo da baia">
+          <img src="opi-2.jpeg.jpeg" alt="O uivo no fundo da baia" class="opiniao-pos-2">
         </div>
         <div class="video-info">
           <span class="video-tag">Proteção Animal • Folha de Candelária</span>
@@ -919,7 +937,7 @@
 
       <a href="https://wp.ufpel.edu.br/superavit/2024/10/18/financas-descomplicadas-o-caminho-para-jovens-mais-conscientes/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="opi-3.jpeg.jpeg" alt="Finanças descomplicadas: o caminho para jovens mais conscientes">
+          <img src="opi-3.jpeg.jpeg" alt="Finanças descomplicadas: o caminho para jovens mais conscientes" class="opiniao-pos-3">
         </div>
         <div class="video-info">
           <span class="video-tag">Dinheiro e Juventude • Superávit</span>
@@ -929,7 +947,7 @@
 
       <a href="https://folhadecandelaria.com.br/noticias/opiniao/tinta-com-suor-de-memoria/" target="_blank" rel="noopener noreferrer" class="video-card">
         <div class="video-thumb">
-          <img src="opi-4.jpeg.jpeg" alt="Tinta com suor de memória">
+          <img src="opi-4.jpeg.jpeg" alt="Tinta com suor de memória" class="opiniao-pos-4">
         </div>
         <div class="video-info">
           <span class="video-tag">Coluna • Folha de Candelária</span>
