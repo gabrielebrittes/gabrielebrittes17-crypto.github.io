@@ -601,4 +601,488 @@
         margin: 1.5rem 3%;
       }
       .pillars {
-        flex-direction: column
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .dot {
+        display: none;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .webjornalismo-grid,
+      .impresso-grid,
+      .capas-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .video-card {
+        flex: 0 0 185px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">Gabriele Brittes</a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#video-reportagens">Vídeo Reportagens</a>
+      <a href="#webjornalismo">Webjornalismo</a>
+      <a href="#jornal-impresso">Jornal impresso</a>
+      <a href="#destaques-de-capa">Destaques de Capa</a>
+    </nav>
+  </header>
+
+  <main id="inicio" class="hero">
+    <div class="hero-photo">
+      <img src="aaa.jpeg" alt="Foto de Gabriele Brittes">
+    </div>
+
+    <div class="hero-content">
+      <h1>Olá, me chamo Gabriele!</h1>
+
+      <div class="pillars">
+        <div class="pillar-item">
+          <span class="pillar-icon">🎓</span>
+          <p>Jornalista formada<br>(UFPel)</p>
+        </div>
+        <span class="dot">•</span>
+        <div class="pillar-item">
+          <span class="pillar-icon">🏛️</span>
+          <p>Assessoria de Imprensa e Comunicação</p>
+        </div>
+        <span class="dot">•</span>
+        <div class="pillar-item">
+          <span class="pillar-icon">🎥</span>
+          <p>Produção de Conteúdo Textual e Audiovisual</p>
+        </div>
+      </div>
+
+      <p class="bio-phrase">
+        Atuo com apuração jornalística, produção multiplataforma e estratégias de comunicação digital para conectar histórias reais ao público.
+      </p>
+
+      <a href="SEU_LINK_DO_CURRICULO_AQUI" target="_blank" class="btn-cv">
+        🔗 Meu Currículo
+      </a>
+    </div>
+  </main>
+
+  <section id="video-reportagens" class="videos-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Vídeo Reportagens ❦</h2>
+      <p class="videos-subtitulo">Clique para assistir ao vídeo completo</p>
+    </div>
+
+    <div class="videos-track">
+      <a href="https://www.instagram.com/reel/DdcM0ZdytRn/?gwpx=aXh3czFmYnE1MGF6" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 1.jpeg" alt="Caminhada antirracista mobiliza comunidade em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Reportagem em Vídeo</span>
+          <div class="video-title">Caminhada antirracista mobiliza comunidade em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DZanSrvyuon/?cnvx=bnc1djFxZ292ZGR4" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 2.jpeg" alt="25º Encontro Municipal celebra a troca de sementes crioulas">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cobertura Especial</span>
+          <div class="video-title">25º Encontro Municipal celebra a troca de sementes crioulas</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/CxJG48Bgj5l/?bqrl=YnE1Nm5uOGZsMW05" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 3.jpeg" alt="Como funcionam as casas de bombas na prevenção contra cheias">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Serviço e Utilidade Pública</span>
+          <div class="video-title">Como funcionam as casas de bombas na prevenção contra cheias</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DXRuw6LkWko/?gwpx=MTF0dWhueGw2M3h4eg==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 4.jpeg" alt='Entrevista: jornalista Isabel Ferrari debate "Inclusão Amorosa"'>
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Entrevista</span>
+          <div class="video-title">Entrevista: jornalista Isabel Ferrari debate "Inclusão Amorosa"</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DcCZWJDyekg/?knvt=MW5jd2I2M2Z1ZW90NQ==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 5.jpeg" alt="Os bastidores e a emoção da final da Taça Sicredi de Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Esporte</span>
+          <div class="video-title">Os bastidores e a emoção da final da Taça Sicredi de Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DeFoX5Tkh0t/?jplx=MWQ4bjB2NzMzcmJkdA==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 6.jpeg" alt="Cobertura ao vivo: a apuração das Eleições 2026">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Política • Ao Vivo</span>
+          <div class="video-title">Cobertura ao vivo: a apuração das Eleições 2026</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DaEFvz9SqyO/?gwpx=ZzF3dHhhdXhzbzdt" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 7.jpeg" alt="Feira no coreto da praça incentiva a adoção responsável de animais">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Comunidade</span>
+          <div class="video-title">Feira no coreto da praça incentiva a adoção responsável de animais</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/CxySAPngQPN/?hvrq=MWFrcDlyZ2s2N2MzZw==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 8.jpeg" alt="Entenda como os ventos influenciam o nível do Canal São Gonçalo">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Clima e Meio Ambiente</span>
+          <div class="video-title">Entenda como os ventos influenciam o nível do Canal São Gonçalo</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/C1dhzz4AcLh/?jplx=cmQydjQ0ZmN6Zmt6" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 9.jpeg" alt="Retrospectiva 2023: os principais projetos da Câmara de Pelotas">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Jornalismo Institucional</span>
+          <div class="video-title">Retrospectiva 2023: os principais projetos da Câmara de Pelotas</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reels/Dc9cR_oyonu/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 10.jpeg" alt="Desfile cívico celebra a Independência do Brasil em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cobertura Especial</span>
+          <div class="video-title">Desfile cívico celebra a Independência do Brasil em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DWT4UHUjg1W/?gwpx=MXc2aW83Yjc0cHlnOA==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 11.jpeg" alt="Destaques e movimentação da Expoagro 2026">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Agronegócio e Eventos</span>
+          <div class="video-title">Destaques e movimentação da Expoagro 2026</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DeO8Re1yj3R/?knvt=MWswb2NkZW50bjZ0aw==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="VÍDEO 12.jpeg" alt="19ª Feira do Livro abre programação cultural em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cultura</span>
+          <div class="video-title">19ª Feira do Livro abre programação cultural em Candelária</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="webjornalismo" class="webjornalismo-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Webjornalismo ❦</h2>
+    </div>
+
+    <div class="webjornalismo-grid">
+      <a href="https://folhadecandelaria.com.br/noticias/geral/o-que-as-bets-tem-a-ver-com-o-aumento-de-casos-de-suicidio/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-01.jpg.jpeg" alt="O que as Bets têm a ver com o aumento de casos de suicídio?" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">O que as Bets têm a ver com o aumento de casos de suicídio?</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/especial/quando-o-outubro-rosa-teve-nome-de-odelia/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-02.jpg.jpeg" alt="Quando o Outubro Rosa teve o nome de Odélia" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Quando o Outubro Rosa teve o nome de Odélia</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/o-panorama-industrial-da-rsc-287/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-03.jpg.jpeg" alt="O panorama industrial da RSC-287" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">O panorama industrial da RSC-287</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/os-esquecidos-do-canil-municipal/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-04.jpg.jpeg" alt="Os esquecidos do canil municipal" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Os esquecidos do canil municipal</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/corretora-de-cerro-branco-ajuda-a-investir-nos-eua/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-05.jpg.jpeg" alt="Corretora de Cerro Branco ajuda a investir nos EUA" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Corretora de Cerro Branco ajuda a investir nos EUA</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/setembro-alerta-sobre-saude-mental/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-06.jpg.jpeg" alt="Setembro alerta sobre saúde mental" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Setembro alerta sobre saúde mental</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/o-rosto-negro-da-mulher-candelariense/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-07.jpg.jpeg" alt="O rosto negro da mulher candelariense" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">O rosto negro da mulher candelariense</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/o-raio-x-do-combate-ao-abandono/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-08.jpg.jpeg" alt="O raio-X do combate ao abandono" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">O raio-X do combate ao abandono</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/qual-o-impacto-da-reducao-da-jornada/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-09.jpg.jpeg" alt="Qual o impacto da redução da jornada?" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Qual o impacto da redução da jornada?</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/sem-categoria/junho-e-o-mes-de-combate-a-violencia-contra-os-idosos/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-10.jpg.jpeg" alt="Junho é o mês de combate à violência contra os idosos" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">Junho é o mês de combate à violência contra os idosos</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/a-historia-da-lacadora-que-coleciona-mais-de-50-trofeus/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-11.jpg.jpeg" alt="A história da laçadora que coleciona mais de 50 troféus" class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">A história da laçadora que coleciona mais de 50 troféus</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/destruicao-para-todo-lado-relata-bombeiro-em-missao-na-venezuela/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="noticia-12.jpg.jpeg" alt='"Destruição para todo o lado", relata bombeiro em missão na Venezuela' class="foto-noticia">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">"Destruição para todo o lado", relata bombeiro em missão na Venezuela</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
+        Mais matérias...
+      </a>
+    </div>
+  </section>
+
+  <section id="jornal-impresso" class="impresso-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Jornal impresso ❦</h2>
+    </div>
+
+    <div class="impresso-grid">
+      <a href="https://folhadecandelaria.com.br/noticias/geral/marianita-ortaca-sera-patrona-da-feira-do-livro/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 1.jpeg" alt="MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO" class="foto-noticia pos-1">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">MARIANITA ORTAÇA SERÁ PATRONA DA FEIRA DO LIVRO</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/especial/de-mae-para-mae-a-saudadetem-nome-de-menina/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 2.jpeg" alt="DE MÃE PARA MÃE: A SAUDADE TEM O NOME DE MENINA" class="foto-noticia pos-2">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">DE MÃE PARA MÃE: A SAUDADE TEM O NOME DE MENINA</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/sem-categoria/a-historia-de-luta-e-superacao-de-carmen/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 3.jpeg" alt="A HISTÓRIA DE LUTA E SUPERAÇÃO DE CARMEN" class="foto-noticia pos-3">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">A HISTÓRIA DE LUTA E SUPERAÇÃO DE CARMEN</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/linhas-de-onibus-rurais-sao-reduzidas/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 4.jpeg" alt="LINHAS DE ÔNIBUS RURAIS SÃO REDUZIDAS" class="foto-noticia pos-4">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">LINHAS DE ÔNIBUS RURAIS SÃO REDUZIDAS</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/meteorologista-candelariense-relata-sobre-o-clima-no-estado/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 5.jpeg" alt="METEOROLOGISTA CANDELARIENSE RELATA SOBRE O CLIMA NO ESTADO" class="foto-noticia pos-5">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">METEOROLOGISTA CANDELARIENSE RELATA SOBRE O CLIMA NO ESTADO</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/paixao-que-atravessa-geracoes/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="FOTO 6.jpeg" alt="PAIXÃO QUE UNE GERAÇÕES" class="foto-noticia pos-6">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">PAIXÃO QUE UNE GERAÇÕES</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/familia-transforma-producao-organica-em-merenda-escolar/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="ESPECIAL 1.jpeg" alt="ESPECIAL DIA DO COLONO E MOTORISTA: FAMÍLIA TRANSFORMA PRODUÇÃO ORGÂNICA EM MERENDA ESCOLAR" class="foto-noticia pos-1">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">ESPECIAL DIA DO COLONO E MOTORISTA: FAMÍLIA TRANSFORMA PRODUÇÃO ORGÂNICA EM MERENDA ESCOLAR</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/a-representatividade-da-mulher-no-campo/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="ESPECIAL 2.jpeg" alt="ESPECIAL DIA DO COLONO E MOTORISTA: A REPRESENTATIVIDADE DA MULHER NO CAMPO" class="foto-noticia pos-2">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">ESPECIAL DIA DO COLONO E MOTORISTA: A REPRESENTATIVIDADE DA MULHER NO CAMPO</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/lugar-de-mulher-e-em-todo-lugar/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <img src="ESPECIAL 3.jpeg" alt='ESPECIAL DIA DO COLONO E MOTORISTA: "LUGAR DE MULHER É EM TODO LUGAR"' class="foto-noticia pos-3">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">ESPECIAL DIA DO COLONO E MOTORISTA: "LUGAR DE MULHER É EM TODO LUGAR"</div>
+      </a>
+
+      <div class="materia-card">
+        <div class="materia-thumb">
+          <img src="ESPECIAL 4.jpeg" alt="ESPECIAL 101 ANOS DO MUNICÍPIO DE CANDELÁRIA: VOCÊ CONHECE A LENDA DA NOVILHA?" class="foto-noticia pos-4">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">ESPECIAL 101 ANOS DO MUNICÍPIO DE CANDELÁRIA: VOCÊ CONHECE A LENDA DA NOVILHA?</div>
+      </div>
+
+      <div class="materia-card">
+        <div class="materia-thumb">
+          <img src="ESPECIAL 5.jpeg" alt="ESPECIAL 101 ANOS DO MUNICÍPIO DE CANDELÁRIA: O FUTURO PASSA PELO OLHAR DA JUVENTUDE" class="foto-noticia pos-5">
+          <img src="folha.jpeg.jpeg" alt="Folha de Candelária" class="selo-folha">
+        </div>
+        <div class="materia-title">ESPECIAL 101 ANOS DO MUNICÍPIO DE CANDELÁRIA: O FUTURO PASSA PELO OLHAR DA JUVENTUDE</div>
+      </div>
+
+      <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
+        Mais matérias...
+      </a>
+    </div>
+  </section>
+
+  <section id="destaques-de-capa" class="impresso-section capas-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Destaques de Capa ❦</h2>
+    </div>
+
+    <div class="capas-grid">
+      <a href="https://folhadecandelaria.com.br/noticias/geral/saude-e-movimento-na-melhor-idade/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 1.jpeg" alt="ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM" class="foto-noticia">
+        </div>
+        <div class="materia-title">ALEGRIA E MOVIMENTO: O SEGREDO PARA VIVER BEM</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/entenda-para-onde-vai-o-lixo-que-voce-descarta/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 2.jpeg" alt="MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA" class="foto-noticia">
+        </div>
+        <div class="materia-title">MEIO AMBIENTE: O DESAFIO ALÉM DA LIXEIRA</div>
+      </a>
+
+      <div class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 3.jpeg" alt="EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS" class="foto-noticia">
+        </div>
+        <div class="materia-title">EQUOTERAPIA NAS ESCOLAS: AUTOESTIMA E SUPERAÇÃO SOBRE QUATRO PATAS</div>
+      </div>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/guia-lopes-entre-as-melhores-do-rio-grande-do-sul/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA 4.jpeg" alt="GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL" class="foto-noticia">
+        </div>
+        <div class="materia-title">GUIA LOPES ESTÁ ENTRE AS MELHORES ESCOLAS DO RIO GRANDE DO SUL</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/geral/por-que-as-pessoas-estao-indo-para-a-academia/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA SAÚDE.jpeg" alt="FOLHA&SAÚDE: CORPO E MENTE EM MOVIMENTO" class="foto-noticia">
+        </div>
+        <div class="materia-title">FOLHA&SAÚDE: CORPO E MENTE EM MOVIMENTO</div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/especial/a-historia-de-uma-geracao-construida-dentro-do-ctg/" target="_blank" rel="noopener noreferrer" class="materia-card">
+        <div class="materia-thumb">
+          <span class="tag-capa">CAPA</span>
+          <img src="CAPA CTG.jpeg" alt="A HISTÓRIA DE UMA GERAÇÃO CONSTRUÍDA DENTRO DO CTG" class="foto-noticia">
+        </div>
+        <div class="materia-title">A HISTÓRIA DE UMA GERAÇÃO CONSTRUÍDA DENTRO DO CTG</div>
+      </a>
+    </div>
+
+    <div class="capas-footer-action">
+      <a href="https://folhadecandelaria.com.br/" target="_blank" rel="noopener noreferrer" class="mais-materias-card">
+        Mais matérias...
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Gabriele Brittes • Portfólio Profissional</p>
+  </footer>
+
+</body>
+</html>
