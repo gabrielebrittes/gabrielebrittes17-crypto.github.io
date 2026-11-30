@@ -196,6 +196,16 @@
       box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
     }
 
+    .producoes-section {
+      padding: 3.5rem 4%;
+      max-width: 1380px;
+      margin: 2.5rem auto;
+      background: linear-gradient(180deg, #f4ecec 0%, #ebdcdc 100%);
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.16);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
+    }
+
     .videos-subtitulo {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.92rem;
@@ -206,6 +216,12 @@
     .videos-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+
+    .producoes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 1.25rem;
     }
 
@@ -557,7 +573,8 @@
     }
 
     @media (max-width: 1100px) {
-      .webjornalismo-grid {
+      .webjornalismo-grid,
+      .producoes-grid {
         grid-template-columns: repeat(3, 1fr);
       }
       .videos-grid,
@@ -588,6 +605,7 @@
 
     @media (max-width: 650px) {
       .webjornalismo-grid,
+      .producoes-grid,
       .videos-grid,
       .impresso-grid,
       .capas-grid {
@@ -606,6 +624,7 @@
     <nav>
       <a href="#inicio">Início</a>
       <a href="#video-reportagens">Vídeo Reportagens</a>
+      <a href="#reportagens-produzidas">Reportagens produzidas</a>
       <a href="#webjornalismo">Webjornalismo</a>
       <a href="#jornal-impresso">Jornal impresso</a>
       <a href="#destaques-de-capa">Destaques de Capa</a>
@@ -783,6 +802,70 @@
         <div class="video-info">
           <span class="video-tag">Cultura</span>
           <div class="video-title">19ª Feira do Livro abre programação cultural em Candelária</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="reportagens-produzidas" class="producoes-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Reportagens produzidas ❦</h2>
+      <p class="videos-subtitulo">Clique para conferir o conteúdo completo</p>
+    </div>
+
+    <div class="producoes-grid">
+      <a href="https://www.instagram.com/reel/DZfJYDPSwB-/?lqvp=aHc3ODJteGZmdjZl" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="produção-1.jpeg.jpeg" alt="Do interior ao Caldeirão com Mion: entrevista com Luciano Silva, vice-campeão do Dupla do Brasil">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Entrevista Exclusiva</span>
+          <div class="video-title">Do interior ao Caldeirão com Mion: entrevista com Luciano Silva, vice-campeão do "Dupla do Brasil"</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/Dew0Ie-S_VC/?hvrq=MWtmMHJteGg3eWlwZg==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="produção-2.jpeg.jpeg" alt="Vozes pela Causa: encontro mobiliza comunidade pela proteção e bem-estar animal">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Cobertura Especial</span>
+          <div class="video-title">Vozes pela Causa: encontro mobiliza comunidade pela proteção e bem-estar animal</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/Dbvg6LPRmN1/?fqnt=MTk4bjFrYWJpbzdkNQ==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="produção-3.jpeg.jpeg" alt="SMED e CMDCA unem forças em iniciativa do Agosto Lilás em Candelária">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Agosto Lilás • Cidadania</span>
+          <div class="video-title">SMED e CMDCA unem forças em iniciativa do Agosto Lilás em Candelária</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/De-EP25SDqk/?knvt=MTR2cGNjd2NkNzJhZA==" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="produção-4.jpeg.jpeg" alt="Final feliz: abrigado no canil de Candelária, cão Espeto conquista adoção em Caxias do Sul">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">História Real</span>
+          <div class="video-title">Final feliz: abrigado no canil de Candelária, cão Espeto conquista adoção em Caxias do Sul</div>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/reel/DaIzu-nSlTe/?fqnt=ODFmcGZ1czE0bG1t" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="produção-5.jpeg.jpeg" alt="28 de junho: reportagem especial destaca o Dia Internacional do Orgulho">
+          <span class="play-centro" aria-hidden="true"></span>
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Reportagem Especial</span>
+          <div class="video-title">28 de junho: reportagem especial destaca o Dia Internacional do Orgulho</div>
         </div>
       </a>
     </div>
