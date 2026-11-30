@@ -206,6 +206,16 @@
       box-shadow: 0 8px 24px rgba(88, 0, 0, 0.06);
     }
 
+    .opiniao-section {
+      padding: 3.5rem 4%;
+      max-width: 1380px;
+      margin: 2.5rem auto;
+      background: linear-gradient(180deg, #f9f2f2 0%, #f2e4e4 100%);
+      border-radius: 18px;
+      border: 1px solid rgba(88, 0, 0, 0.14);
+      box-shadow: 0 8px 24px rgba(88, 0, 0, 0.05);
+    }
+
     .videos-subtitulo {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.92rem;
@@ -222,6 +232,12 @@
     .producoes-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .opiniao-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
       gap: 1.25rem;
     }
 
@@ -578,6 +594,7 @@
         grid-template-columns: repeat(3, 1fr);
       }
       .videos-grid,
+      .opiniao-grid,
       .impresso-grid,
       .capas-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -607,6 +624,7 @@
       .webjornalismo-grid,
       .producoes-grid,
       .videos-grid,
+      .opiniao-grid,
       .impresso-grid,
       .capas-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -625,6 +643,7 @@
       <a href="#inicio">Início</a>
       <a href="#video-reportagens">Vídeo Reportagens</a>
       <a href="#reportagens-produzidas">Reportagens produzidas</a>
+      <a href="#artigos-de-opiniao">Artigos de Opinião</a>
       <a href="#webjornalismo">Webjornalismo</a>
       <a href="#jornal-impresso">Jornal impresso</a>
       <a href="#destaques-de-capa">Destaques de Capa</a>
@@ -866,6 +885,55 @@
         <div class="video-info">
           <span class="video-tag">Reportagem Especial</span>
           <div class="video-title">28 de junho: reportagem especial destaca o Dia Internacional do Orgulho</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="artigos-de-opiniao" class="opiniao-section">
+    <div class="webjornalismo-header">
+      <h2>❦ Artigos de Opinião ❦</h2>
+      <p class="videos-subtitulo">Clique para ler o texto completo</p>
+    </div>
+
+    <div class="opiniao-grid">
+      <a href="https://wp.ufpel.edu.br/superavit/2025/02/20/opiniao-por-que-o-brasil-continua-sendo-um-pais-desigual/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="opi-1.jpeg.jpeg" alt="Por que o Brasil continua sendo um país desigual?">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Desigualdade • Superávit</span>
+          <div class="video-title">Por que o Brasil continua sendo um país desigual?</div>
+        </div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/opiniao/o-uivo-no-fundo-da-baia/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="opi-2.jpeg.jpeg" alt="O uivo no fundo da baia">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Proteção Animal • Folha de Candelária</span>
+          <div class="video-title">O uivo no fundo da baia</div>
+        </div>
+      </a>
+
+      <a href="https://wp.ufpel.edu.br/superavit/2024/10/18/financas-descomplicadas-o-caminho-para-jovens-mais-conscientes/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="opi-3.jpeg.jpeg" alt="Finanças descomplicadas: o caminho para jovens mais conscientes">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Dinheiro e Juventude • Superávit</span>
+          <div class="video-title">Finanças descomplicadas: o caminho para jovens mais conscientes</div>
+        </div>
+      </a>
+
+      <a href="https://folhadecandelaria.com.br/noticias/opiniao/tinta-com-suor-de-memoria/" target="_blank" rel="noopener noreferrer" class="video-card">
+        <div class="video-thumb">
+          <img src="opi-4.jpeg.jpeg" alt="Tinta com suor de memória">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Coluna • Folha de Candelária</span>
+          <div class="video-title">Tinta com suor de memória</div>
         </div>
       </a>
     </div>
